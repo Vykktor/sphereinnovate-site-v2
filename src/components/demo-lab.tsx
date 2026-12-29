@@ -1,5 +1,6 @@
 "use client";
 
+import { DemoPreview } from "@/components/demo-preview";
 import { useState } from "react";
 import { Monitor, Smartphone, Tablet } from "lucide-react";
 
@@ -70,8 +71,8 @@ export function DemoLab() {
           </div>
         </div>
 
-        <div className="flex min-h-96 items-center justify-center rounded-3xl border p-8 text-center text-lg">
-          {company || "Your company"} · {industry} · {goal} · {device}
+        <div className="flex min-h-96 items-center justify-center rounded-3xl bg-surface p-6">
+            <DemoPreview industry={industry} company={company} goal={goal} device={device} />
         </div>
       </div>
     </section>
