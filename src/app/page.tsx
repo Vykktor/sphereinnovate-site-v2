@@ -1,5 +1,6 @@
 import { DemoLab } from "@/components/demo-lab";
 import { Services } from "@/components/services";
+import { Work } from "@/components/work";
 import { Hero } from "@/components/hero";
 import { SiteHeader } from "@/components/site-header";
 
