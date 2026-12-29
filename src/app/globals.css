@@ -128,3 +128,19 @@
     @apply font-sans;
   }
 }
+
+/* SphereInnovate brand */
+:root {
+  --background: #ffffff;
+  --foreground: #17181b;
+  --primary: #17181b;
+  --primary-foreground: #ffffff;
+  --muted-foreground: #5f6065;
+}
+
+@theme inline {
+  --color-navy: #010560;
+  --color-mint: #01d49a;
+  --color-cyan: #00d3ff;
+  --color-surface: #f2f2ef;
+}
