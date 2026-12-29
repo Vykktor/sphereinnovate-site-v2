@@ -12,7 +12,7 @@ export function Hero() {
           </p>
 
           <h1 className="mt-6 text-5xl font-semibold tracking-tight text-balance md:text-6xl">
-            See your website <span className="text-muted-foreground">before you pay for it.</span>
+            Build what moves your business <span className="text-muted-foreground">forward.</span></span>
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
