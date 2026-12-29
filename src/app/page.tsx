@@ -1,3 +1,4 @@
+import { DemoLab } from "@/components/demo-lab";
 import { Hero } from "@/components/hero";
 import { SiteHeader } from "@/components/site-header";
 
@@ -7,6 +8,7 @@ export default function Home() {
       <SiteHeader />
       <main>
         <Hero />
+        <DemoLab />
       </main>
     </>
   );
